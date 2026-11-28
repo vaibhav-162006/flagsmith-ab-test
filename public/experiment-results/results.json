@@ -1,0 +1,71 @@
+{
+  "experiment": "signup_form_fields",
+  "hypothesis": "Shorter forms (3 fields) convert better than longer forms (6 fields)",
+  "totalUsers": 2000,
+  "variants": {
+    "three_field": {
+      "users": 1039,
+      "conversions": 166,
+      "conversionRate": 16
+    },
+    "six_field": {
+      "users": 961,
+      "conversions": 66,
+      "conversionRate": 6.9
+    }
+  },
+  "lift": 132.6,
+  "winner": "three_field",
+  "significance": {
+    "zScore": 6.36,
+    "pValue": 0,
+    "significant": true
+  },
+  "dailyBreakdown": [
+    {
+      "day": 1,
+      "three_field": {
+        "users": 240,
+        "conversions": 42
+      },
+      "six_field": {
+        "users": 260,
+        "conversions": 22
+      }
+    },
+    {
+      "day": 2,
+      "three_field": {
+        "users": 256,
+        "conversions": 41
+      },
+      "six_field": {
+        "users": 244,
+        "conversions": 18
+      }
+    },
+    {
+      "day": 3,
+      "three_field": {
+        "users": 263,
+        "conversions": 34
+      },
+      "six_field": {
+        "users": 237,
+        "conversions": 17
+      }
+    },
+    {
+      "day": 4,
+      "three_field": {
+        "users": 280,
+        "conversions": 49
+      },
+      "six_field": {
+        "users": 220,
+        "conversions": 9
+      }
+    }
+  ],
+  "timestamp": "2026-11-28T09:12:04.112Z"
+}
